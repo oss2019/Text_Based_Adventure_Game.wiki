@@ -1,0 +1,6 @@
+Here are the steps that one could follow in order to get started with contributing to this repo:
+
+ ### 1. Getting familiar with git
+  - Set up SSH key on your github account, clone and push using ssh (not HTTPs)
+  - Being able to create new branch, and switch across branches via terminal.
+  - 
