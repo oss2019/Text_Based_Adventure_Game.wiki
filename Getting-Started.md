@@ -5,4 +5,4 @@ Here are the steps that one could follow in order to get started with contributi
   - Being able to create new branch, and switch across branches via terminal.
   - Being able to pull/ fetch changes from remote branches, and merge to local branch.
   - Solve merge conflict and commit.
-  - 
+  - Switch back to older commits if required, and create a new branch from there.
